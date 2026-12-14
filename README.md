@@ -101,7 +101,7 @@ Pantau akun Instagram dan terima notifikasi WhatsApp saat ada postingan baru, ke
    | Windows 10 / 11 | `DHub-Setup-x.y.z.exe` |
    | macOS | `DHub-x.y.z-universal.dmg` |
 
-3. Jalankan installer. Tidak perlu memasang Node.js atau program tambahan.
+3. Jalankan installer. 
 4. Buka DHub, masukkan **licence**, lalu aplikasi siap dipakai.
 
 > [!NOTE]
@@ -112,7 +112,7 @@ Pantau akun Instagram dan terima notifikasi WhatsApp saat ada postingan baru, ke
 ## ❓ FAQ
 
 <details>
-<summary><b>Apakah perlu memasang Node.js atau program tambahan?</b></summary>
+<summary><b>Apakah perlu memasang program tambahan?</b></summary>
 
 Tidak. Jalankan installer, buka DHub, masukkan licence, lalu siap dipakai.
 </details>

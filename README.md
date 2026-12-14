@@ -29,7 +29,7 @@ Mengelola banyak akun butuh sistem yang rapi. DHub dibuat untuk **content creato
 |---|---|
 | 🗂️ **Satu dashboard** | Semua akun di satu tempat, sesi dan data tidak tercampur |
 | 🤖 **Otomatis** | Komentar, like, save, repost, dan follow berjalan sendiri sesuai jadwal |
-| 🔒 **Terpisah per akun** | Browser, cookie, dan proxy tersendiri untuk tiap akun |
+| 🔒 **Terpisah per akun** | Browser, data akun, dan proxy tersendiri untuk tiap akun |
 | 📱 **Kontrol dari HP** | Pantau dan jalankan task lewat Remote, dari mana saja |
 
 ---
@@ -45,7 +45,7 @@ Mengelola banyak akun butuh sistem yang rapi. DHub dibuat untuk **content creato
 ## ✨ Fitur
 
 ### 🗂️ Multi Account
-Satu dashboard untuk semua akun. Tiap akun punya jendela browser, cookie, dan penyimpanan sendiri, ditambah proxy, User-Agent, dan zona waktu sendiri.
+Satu dashboard untuk semua akun. Tiap akun punya jendela browser dan penyimpanan sendiri, ditambah proxy, User-Agent, dan zona waktu sendiri.
 
 <div align="center">
 <img src="docs/images/03-akun.png" alt="Daftar akun" width="800">
@@ -147,7 +147,7 @@ Bisa. Lewat Remote, Anda bisa memantau task yang berjalan, menjalankan atau meng
 
 Ingin mencoba DHub, tahu harga, atau butuh demo?
 
-**Hubungi langsung lewat Instagram: [@05.30aM](https://instagram.com/05.30aM)**
+**Hubungi langsung lewat Instagram: [@05.30am](https://instagram.com/05.30am)**
 
 ---
 
